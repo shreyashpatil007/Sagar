@@ -25,8 +25,10 @@
             color: var(--dark-text);
             line-height: 1.6;
             background-color: var(--white);
+            -webkit-text-size-adjust: 100%;
         }
 
+        /* Responsive Header */
         header {
             background-color: var(--white);
             box-shadow: 0 2px 10px rgba(0,0,0,0.08);
@@ -40,11 +42,13 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 15px 8%;
+            padding: 15px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         .logo {
-            font-size: 22px;
+            font-size: 20px;
             font-weight: 800;
             color: var(--primary-color);
             letter-spacing: 0.5px;
@@ -53,62 +57,64 @@
         .nav-links {
             list-style: none;
             display: flex;
+            flex-wrap: wrap;
         }
 
         .nav-links li {
-            margin-left: 25px;
+            margin-left: 20px;
         }
 
         .nav-links a {
             text-decoration: none;
             color: var(--dark-text);
             font-weight: 600;
-            font-size: 15px;
+            font-size: 14px;
             transition: color 0.3s;
+            white-space: nowrap;
         }
 
         .nav-links a:hover {
             color: var(--primary-color);
         }
 
-        /* Clean Hero Section without garbage photos */
+        /* Responsive Hero Section */
         .hero {
             background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
-            height: 65vh;
+            min-height: 55vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
             color: var(--white);
-            padding: 0 20px;
-            margin-top: 65px;
+            padding: 40px 20px;
+            margin-top: 60px;
         }
 
         .hero h1 {
-            font-size: 44px;
+            font-size: 36px;
             margin-bottom: 15px;
             font-weight: 700;
+            max-width: 800px;
         }
 
         .hero p {
-            font-size: 18px;
-            max-width: 750px;
-            margin-bottom: 30px;
-            font-weight: 300;
+            font-size: 16px;
+            max-width: 700px;
+            margin-bottom: 25px;
             color: #e8f5e9;
         }
 
         .btn {
             background-color: #ffffff;
             color: var(--primary-color);
-            padding: 12px 28px;
+            padding: 12px 24px;
             text-decoration: none;
             font-weight: 700;
             border-radius: 4px;
             transition: all 0.3s;
             text-transform: uppercase;
-            font-size: 14px;
+            font-size: 13px;
             letter-spacing: 0.5px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
@@ -118,15 +124,17 @@
             transform: translateY(-2px);
         }
 
-        /* Sections General */
+        /* Section Settings */
         section {
-            padding: 70px 8%;
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
         .section-title {
             text-align: center;
-            font-size: 30px;
-            margin-bottom: 45px;
+            font-size: 26px;
+            margin-bottom: 35px;
             color: var(--secondary-color);
             font-weight: 700;
         }
@@ -134,29 +142,28 @@
         .section-title::after {
             content: '';
             display: block;
-            width: 50px;
+            width: 40px;
             height: 3px;
             background-color: var(--primary-color);
             margin: 8px auto 0;
         }
 
-        /* Overview Page */
+        /* About Section Grid */
         .about-grid {
             display: grid;
             grid-template-columns: 1.2fr 0.8fr;
-            gap: 40px;
-            align-items: start;
+            gap: 30px;
         }
 
         .about-info h3 {
             color: var(--secondary-color);
-            font-size: 22px;
+            font-size: 20px;
             margin-bottom: 15px;
         }
 
         .about-card {
             background: var(--light-bg);
-            padding: 25px;
+            padding: 20px;
             border-radius: 6px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.04);
         }
@@ -164,7 +171,7 @@
         .about-card h4 {
             color: var(--primary-color);
             margin-bottom: 12px;
-            font-size: 16px;
+            font-size: 15px;
             text-transform: uppercase;
         }
 
@@ -173,51 +180,52 @@
             margin-bottom: 8px;
         }
 
-        /* Services Grid */
+        /* Infrastructure Fleet Block */
         .infra-alert {
             background: var(--accent-green);
             padding: 20px;
             border-radius: 6px;
-            margin-bottom: 35px;
+            margin-bottom: 30px;
             border-left: 5px solid var(--primary-color);
         }
 
         .infra-alert h3 {
             color: var(--secondary-color);
-            font-size: 18px;
+            font-size: 17px;
             margin-bottom: 8px;
         }
 
         .infra-alert ul {
             margin-left: 20px;
             margin-top: 8px;
+            font-size: 14px;
         }
 
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
+            gap: 20px;
         }
 
         .service-card {
             background: var(--white);
-            padding: 25px;
+            padding: 20px;
             border-radius: 6px;
             border-top: 4px solid var(--primary-color);
             box-shadow: 0 4px 10px rgba(0,0,0,0.05);
         }
 
         .service-card h3 {
-            font-size: 18px;
-            margin-bottom: 12px;
+            font-size: 17px;
+            margin-bottom: 10px;
             color: var(--secondary-color);
         }
 
         /* Portfolio Grid */
         .portfolio-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
         }
 
         .portfolio-card {
@@ -228,14 +236,8 @@
         }
 
         .portfolio-img-box {
-            height: 250px;
+            height: 220px;
             background-color: #e0e0e0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #555;
-            font-weight: 600;
-            font-size: 15px;
             background-position: center;
             background-size: cover;
             background-repeat: no-repeat;
@@ -243,96 +245,129 @@
         }
 
         .portfolio-body {
-            padding: 20px;
+            padding: 15px;
         }
 
         .status-badge {
             background: var(--primary-color);
             color: var(--white);
             padding: 3px 8px;
-            font-size: 11px;
+            font-size: 10px;
             font-weight: bold;
             border-radius: 3px;
             text-transform: uppercase;
         }
 
         .portfolio-body h3 {
-            margin-top: 10px;
-            font-size: 18px;
+            margin-top: 8px;
+            font-size: 17px;
             color: var(--secondary-color);
         }
 
-        /* Full Contact Us Section */
+        /* Contact Section Grid */
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 40px;
+            gap: 30px;
         }
 
         .contact-form-box input, .contact-form-box textarea {
             width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
+            padding: 10px;
+            margin-bottom: 12px;
             border: 1px solid #ccc;
             border-radius: 4px;
             font-size: 14px;
         }
 
         .contact-form-box button {
-            background-color: var(--primary-color);
             color: white;
             border: none;
-            padding: 12px 25px;
+            padding: 12px 20px;
             font-weight: bold;
             border-radius: 4px;
             cursor: pointer;
             transition: background 0.3s;
-        }
-
-        .contact-form-box button:hover {
-            background-color: var(--secondary-color);
+            font-size: 14px;
+            width: 100%;
         }
 
         .contact-details p {
-            margin-bottom: 15px;
-            font-size: 15px;
+            margin-bottom: 12px;
+            font-size: 14px;
         }
 
-        .whatsapp-btn {
-            display: inline-flex;
-            align-items: center;
-            background-color: #25D366;
-            color: white;
-            padding: 10px 20px;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 4px;
-            margin-top: 15px;
-            transition: background 0.3s;
-        }
-
-        .whatsapp-btn:hover {
-            background-color: #128C7E;
-        }
-
-        /* Footer */
         footer {
             background-color: #1a1d20;
             color: #adb5bd;
-            padding: 30px 8% 20px;
-            font-size: 14px;
-            border-top: 1px solid #343a40;
+            padding: 20px 5%;
+            font-size: 13px;
+            text-align: center;
         }
 
-        .footer-bottom {
-            text-align: center;
-            font-size: 13px;
+        /* ==================================================== */
+        /* 📱 AUTOMATIC RESPONSIVE MOBILE MEDIA QUERIES 📱       */
+        /* ==================================================== */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                padding: 10px;
+            }
+
+            .logo {
+                margin-bottom: 10px;
+                font-size: 18px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .nav-links li {
+                margin-left: 0;
+                margin: 0 8px;
+            }
+
+            .hero {
+                margin-top: 90px;
+                padding: 30px 15px;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            section {
+                padding: 40px 15px;
+            }
+
+            .about-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .portfolio-img-box {
+                height: 180px;
+            }
+            
+            .contact-form-box div {
+                flex-direction: column;
+            }
         }
     </style>
 </head>
 <body>
 
-    <!-- Header / Navigation Bar -->
+    <!-- Header Navigation -->
     <header>
         <div class="nav-container">
             <div class="logo">TAKAU UPCYCLING COMPANY</div>
@@ -346,7 +381,7 @@
         </div>
     </header>
 
-    <!-- Clean Hero / Main Banner without waste background -->
+    <!-- Hero / Main Banner -->
     <section id="home" class="hero">
         <h1>Sustainable Legacy Waste Management</h1>
         <p>Transforming open dumpsites, reclaiming precious urban land, and advancing circular economy solutions across Maharashtra via scientific biomining technologies.</p>
@@ -371,45 +406,45 @@
         </div>
     </section>
 
-    <!-- Services & Heavy Fleet Infrastructure Section -->
-    <section id="services" style="background-color: var(--light-bg);">
-        <h2 class="section-title">Technical Infrastructure & Services</h2>
-        
-        <!-- Live Fleet Block -->
-        <div class="infra-alert">
-            <h3>⚡ On-Site Heavy Machinery Mobilization Ready</h3>
-            <p>We hold dedicated earthmoving and specialized logistical infrastructure to ensure relentless on-ground operations and rapid turnaround for local government corporations:</p>
-            <ul>
-                <li><strong>Heavy Excavator / JCB Assets:</strong> Deployed for high-volume legacy stack clearing, feeding screeners, and active windrow management.[cite: 1]</li>
-                <li><strong>Heavy-Duty Tipper Units:</strong> Mobilized for swift internal transport of segregated inert materials, organic soil, and fraction outputs.[cite: 1]</li>
-            </ul>
-        </div>
+    <!-- Infrastructure & Services Section -->
+    <section id="services" style="background-color: var(--light-bg); max-width: 100%;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 5%;">
+            <h2 class="section-title">Technical Infrastructure & Services</h2>
+            
+            <div class="infra-alert">
+                <h3>⚡ On-Site Heavy Machinery Mobilization Ready</h3>
+                <p>We hold dedicated earthmoving and specialized logistical infrastructure to ensure relentless on-ground operations and rapid turnaround for local government corporations:</p>
+                <ul>
+                    <li><strong>Heavy Excavator / JCB Assets:</strong> Deployed for high-volume legacy stack clearing, feeding screeners, and active windrow management.[cite: 1]</li>
+                    <li><strong>Heavy-Duty Tipper Units:</strong> Mobilized for swift internal transport of segregated inert materials, organic soil, and fraction outputs.[cite: 1]</li>
+                </ul>
+            </div>
 
-        <div class="services-grid">
-            <div class="service-card">
-                <h3>1. Bio-Remediation & Stabilization</h3>
-                <p>Systematic stabilization of municipal solid waste via air-exposure layouts and advanced bio-cultures to quickly knock off odor and clear microbial hazards.</p>
-            </div>
-            <div class="service-card">
-                <h3>2. High-Efficiency Screening</h3>
-                <p>Deploying heavy-duty mechanical screeners and conveyor structures to break massive dump stacks down into clean organic portions, aggregates, and recyclables.</p>
-            </div>
-            <div class="service-card">
-                <h3>3. Green Resource Recovery</h3>
-                <p>Maximum diversion of waste into high-value components: Refuse-Derived Fuel (RDF) for heavy cement kilns, and nutrient bio-soils for landscape usage.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>1. Bio-Remediation & Stabilization</h3>
+                    <p>Systematic stabilization of municipal solid waste via air-exposure layouts and advanced bio-cultures to quickly knock off odor and clear microbial hazards.</p>
+                </div>
+                <div class="service-card">
+                    <h3>2. High-Efficiency Screening</h3>
+                    <p>Deploying heavy-duty mechanical screeners and conveyor structures to break massive dump stacks down into clean organic portions, aggregates, and recyclables.</p>
+                </div>
+                <div class="service-card">
+                    <h3>3. Green Resource Recovery</h3>
+                    <p>Maximum diversion of waste into high-value components: Refuse-Derived Fuel (RDF) for heavy cement kilns, and nutrient bio-soils for landscape usage.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Live Execution / Portfolio Section with Image Placeholders -->
+    <!-- Executed / Portfolio Section -->
     <section id="portfolio">
         <h2 class="section-title">Executed & Ongoing Operations</h2>
         <div class="portfolio-grid">
             
             <!-- Project Card 1: Nagpur -->
             <div class="portfolio-card">
-                <div class="portfolio-img-box" style="background-image: url('Nagpur.jpeg');">
-                </div>
+                <div class="portfolio-img-box" style="background-image: url('Nagpur.jpeg');"></div>
                 <div class="portfolio-body">
                     <span class="status-badge">Completed</span>
                     <h3>Nagpur Biomining Work</h3>
@@ -420,8 +455,7 @@
 
             <!-- Project Card 2: Hinganghat -->
             <div class="portfolio-card">
-                <div class="portfolio-img-box" style="background-image: url('Hinganghat.jpeg');">
-                </div>
+                <div class="portfolio-img-box" style="background-image: url('Hinganghat.jpeg');"></div>
                 <div class="portfolio-body">
                     <span class="status-badge">Completed</span>
                     <h3>Hinganghat Biomining Work</h3>
@@ -429,64 +463,72 @@
                     <p style="font-size: 12px; margin-top: 12px; color: #888;"><strong>Location:</strong> Sayaji Nagar, Hinganghat, Maharashtra</p>
                 </div>
             </div>
+
+        </div>
     </section>
 
-    <!-- Contact Us Section (Newly Created) -->
-    <<!-- 100% Working Contact Us Section -->
-    <section id="contact" style="background-color: var(--light-bg);">
-        <h2 class="section-title">Contact Us</h2>
-        <div class="contact-grid">
-            
-            <!-- JavaScript Triggered Form Box -->
-            <div class="contact-form-box" style="background: white; padding: 30px; border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
-                <h3 style="margin-bottom: 15px; color: var(--secondary-color);">Send us a Message</h3>
+    <!-- Contact Us Section -->
+    <section id="contact" style="background-color: var(--light-bg); max-width: 100%;">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 5%;">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
                 
-                <form id="enquiryForm" onsubmit="processEnquiry(event)">
-                    <input type="text" id="clientName" placeholder="Your Name / Department Name" required>
-                    <input type="email" id="clientEmail" placeholder="Your Email Address" required>
-                    <input type="text" id="clientPhone" placeholder="Phone Number / Mobile" required>
-                    <textarea id="clientMessage" rows="4" placeholder="How can we assist you with Biomining solutions?" required></textarea>
+                <!-- Contact Form -->
+                <div class="contact-form-box" style="background: white; padding: 30px; border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="margin-bottom: 15px; color: var(--secondary-color);">Send us a Message</h3>
                     
-                    <div style="display: flex; gap: 10px;">
-                        <button type="submit" style="background-color: var(--primary-color);">📧 Send via Email</button>
-                        <button type="button" onclick="sendViaWhatsApp()" style="background-color: #25D366; color: white; border: none; padding: 12px 25px; font-weight: bold; border-radius: 4px; cursor: pointer;">💬 Send via WhatsApp</button>
-                    </div>
-                </form>
-            </div>
+                    <form id="enquiryForm" onsubmit="processEnquiry(event)">
+                        <input type="text" id="clientName" placeholder="Your Name / Department Name" required>
+                        <input type="email" id="clientEmail" placeholder="Your Email Address" required>
+                        <input type="text" id="clientPhone" placeholder="Phone Number / Mobile" required>
+                        <textarea id="clientMessage" rows="4" placeholder="How can we assist you with Biomining solutions?" required></textarea>
+                        
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <button type="submit" style="background-color: var(--primary-color); flex: 1; min-width: 140px;">📧 Send via Email</button>
+                            <button type="button" onclick="sendViaWhatsApp()" style="background-color: #25D366; color: white; flex: 1; min-width: 140px;">💬 Send via WhatsApp</button>
+                        </div>
+                    </form>
+                </div>
 
-            <!-- Info Details Box -->
-            <div class="contact-details" style="padding: 10px 20px;">
-                <h3 style="margin-bottom: 20px; color: var(--secondary-color);">Get In Touch Directly</h3>
-                <p><strong>📍 Registered Address:</strong><br>Datta Nagar, Behind Nagar Parishad Qtr, Nagpur Road, Chandrapur, Maharashtra, 442401 India</p>
-                <p><strong>✉️ Official Email ID:</strong><br><a href="mailto:contact@takauupcycling.com" style="color: var(--primary-color); font-weight: 600;">shreyashchaudhari47@gmail.com</a></p>
-                <p><strong>📞 Contact Number / Mobile:</strong><br><a href="tel:+919876543210" style="color: var(--primary-color); font-weight: 600;">+91 9370742788 / +91 9890665698</a></p>
+                <!-- Info Details Box -->
+                <div class="contact-details" style="padding: 10px 0px;">
+                    <h3 style="margin-bottom: 20px; color: var(--secondary-color);">Get In Touch Directly</h3>
+                    <p><strong>📍 Registered Address:</strong><br>Datta Nagar, Behind Nagar Parishad Qtr, Nagpur Road, Chandrapur, Maharashtra, 442401 India</p>
+                    <p><strong>✉️ Official Email ID:</strong><br><a href="mailto:shreyashchaudhari47@gmail.com" style="color: var(--primary-color); font-weight: 600;">shreyashchaudhari47@gmail.com</a></p>
+                    <p><strong>📞 Contact Number / Mobile:</strong><br><a href="tel:+919370742788" style="color: var(--primary-color); font-weight: 600;">+91 9370742788</a> / <a href="tel:+919890665698" style="color: var(--primary-color); font-weight: 600;">+91 9890665698</a></p>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- JavaScript code for instant form redirection and field clearing -->
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Takau Upcycling Company. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript code for instant form redirection -->
     <script>
-        // Change this to your real team details
-        const YOUR_EMAIL = "shreyashchuadhari47@gmail.com"; 
-        const YOUR_WHATSAPP_NUMBER = "9370742788"; // Country code (91) compulsory
+        const YOUR_EMAIL = "shreyashchaudhari47@gmail.com"; 
+        const YOUR_WHATSAPP_NUMBER = "919370742788"; // Country code (91) added
 
         function processEnquiry(event) {
-            event.preventDefault(); // Blocks page refresh
+            event.preventDefault(); 
             
             const name = document.getElementById("clientName").value;
             const email = document.getElementById("clientEmail").value;
             const phone = document.getElementById("clientPhone").value;
             const msg = document.getElementById("clientMessage").value;
 
-            // Generate Email Body
             const subject = encodeURIComponent("New Biomining Enquiry - Takau Upcycling");
             const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nMessage: ${msg}`);
             
-            // Opens default mail app (Outlook/Gmail)
             window.location.href = `mailto:${YOUR_EMAIL}?subject=${subject}&body=${body}`;
 
             alert('Enquiry data prepared! Clearing form fields...');
-            document.getElementById("enquiryForm").reset(); // Empties fields immediately
+            document.getElementById("enquiryForm").reset(); 
         }
 
         function sendViaWhatsApp() {
@@ -500,23 +542,14 @@
                 return;
             }
 
-            // Generate WhatsApp text format
             const text = encodeURIComponent(`*New Biomining Enquiry*\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Message:* ${msg}`);
             
-            // Opens Web WhatsApp / WhatsApp Mobile Application
             window.open(`https://wa.me/${YOUR_WHATSAPP_NUMBER}?text=${text}`, '_blank');
 
             alert('WhatsApp redirect triggered! Clearing form fields...');
-            document.getElementById("enquiryForm").reset(); // Empties fields immediately
+            document.getElementById("enquiryForm").reset(); 
         }
     </script>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Takau Upcycling Company. All Rights Reserved.</p>
-        </div>
-    </footer>
 
 </body>
 </html>
